@@ -135,3 +135,15 @@ pip install opencv-python pillow numpy
 pip install python-dotenv  
 pip install email-validator
 pip install sqlalchemy pymysql fastapi
+
+
+Do giới hạn dung lượng của GitHub, các model đã huấn luyện
+không được lưu trực tiếp trong repository.
+
+Vui lòng tải model tại Google Drive:
+
+👉 https://drive.google.com/drive/folders/1k0vSPEHLekLXXL48ubp6PDcYn05lBaBA?usp=sharing
+
+Sau khi tải về, giải nén và đặt vào thư mục:
+
+backend/models/
