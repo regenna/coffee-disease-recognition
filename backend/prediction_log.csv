@@ -1,0 +1,218 @@
+datetime,request_id,model,label,confidence,time_ms,overall_label,is_overall
+2025-12-18 16:16:31,4abcad17-d63a-49e3-b4b5-79a8eba5df4c,efficientnet,Leaf rust,88.67,1323.88,Leaf rust,1
+2025-12-18 16:16:31,4abcad17-d63a-49e3-b4b5-79a8eba5df4c,mobilenet,Leaf rust,99.61,191.93,Leaf rust,1
+2025-12-18 16:16:31,4abcad17-d63a-49e3-b4b5-79a8eba5df4c,swin,Leaf rust,99.05,618.01,Leaf rust,1
+2025-12-19 00:37:58,b4590416-9a1c-4b96-bb15-d046a32ffa3d,efficientnet,Miner,96.35,4939.12,Cerscospora,0
+2025-12-19 00:37:58,b4590416-9a1c-4b96-bb15-d046a32ffa3d,mobilenet,Cerscospora,99.84,2806.53,Cerscospora,1
+2025-12-19 00:37:58,b4590416-9a1c-4b96-bb15-d046a32ffa3d,swin,Cerscospora,99.84,284.5,Cerscospora,1
+2025-12-19 00:40:11,db725729-6af5-4949-adc4-643d7d6c4a3d,efficientnet,Cerscospora,98.9,3977.82,Cerscospora,1
+2025-12-19 00:40:11,db725729-6af5-4949-adc4-643d7d6c4a3d,mobilenet,Cerscospora,100.0,2675.02,Cerscospora,1
+2025-12-19 00:40:11,db725729-6af5-4949-adc4-643d7d6c4a3d,swin,Cerscospora,99.81,221.09,Cerscospora,1
+2025-12-22 10:57:23,385e97b7-1acc-4fd1-9a26-c6f9dbcbfa82,efficientnet,Healthy,88.97,4329.24,Healthy,1
+2025-12-22 10:57:23,385e97b7-1acc-4fd1-9a26-c6f9dbcbfa82,mobilenet,Healthy,75.57,1949.98,Healthy,1
+2025-12-22 10:57:23,385e97b7-1acc-4fd1-9a26-c6f9dbcbfa82,swin,Healthy,99.31,325.26,Healthy,1
+2025-12-22 10:58:01,288cd9fb-3042-4726-9358-8e0549980cc8,efficientnet,Leaf rust,93.32,207.77,Leaf rust,1
+2025-12-22 10:58:01,288cd9fb-3042-4726-9358-8e0549980cc8,mobilenet,Leaf rust,98.42,167.34,Leaf rust,1
+2025-12-22 10:58:01,288cd9fb-3042-4726-9358-8e0549980cc8,swin,Leaf rust,99.41,248.32,Leaf rust,1
+2025-12-22 11:08:14,14ac6a15-4eeb-4b00-9a18-d4df506e156f,efficientnet,Leaf rust,95.58,236.09,Leaf rust,1
+2025-12-22 11:08:14,14ac6a15-4eeb-4b00-9a18-d4df506e156f,mobilenet,Không xác định,51.45,211.31,Leaf rust,0
+2025-12-22 11:08:14,14ac6a15-4eeb-4b00-9a18-d4df506e156f,swin,Không xác định,61.58,249.3,Leaf rust,0
+2025-12-22 11:09:14,c325da9c-245d-4ec7-8c12-668ff948e216,efficientnet,Không xác định,53.83,220.98,Leaf rust,0
+2025-12-22 11:09:14,c325da9c-245d-4ec7-8c12-668ff948e216,mobilenet,Leaf rust,99.67,165.15,Leaf rust,1
+2025-12-22 11:09:14,c325da9c-245d-4ec7-8c12-668ff948e216,swin,Leaf rust,83.71,258.58,Leaf rust,1
+2025-12-22 11:09:46,31e1a449-c6b9-4493-b4d1-8a9203ee68ed,efficientnet,Miner,99.68,234.76,Miner,1
+2025-12-22 11:09:46,31e1a449-c6b9-4493-b4d1-8a9203ee68ed,mobilenet,Miner,98.59,190.44,Miner,1
+2025-12-22 11:09:46,31e1a449-c6b9-4493-b4d1-8a9203ee68ed,swin,Không xác định,72.48,241.86,Miner,0
+2025-12-22 11:13:58,ab5883f5-0a4b-4a33-aa78-9d4ebddb3c83,efficientnet,Leaf rust,95.58,260.63,Leaf rust,1
+2025-12-22 11:13:58,ab5883f5-0a4b-4a33-aa78-9d4ebddb3c83,mobilenet,Không xác định,51.45,187.48,Leaf rust,0
+2025-12-22 11:13:58,ab5883f5-0a4b-4a33-aa78-9d4ebddb3c83,swin,Không xác định,61.58,261.42,Leaf rust,0
+2025-12-22 11:14:52,d8873469-4711-4567-b9dc-4db98518d805,efficientnet,Leaf rust,75.71,237.13,Leaf rust,1
+2025-12-22 11:14:52,d8873469-4711-4567-b9dc-4db98518d805,mobilenet,Leaf rust,99.99,204.05,Leaf rust,1
+2025-12-22 11:14:52,d8873469-4711-4567-b9dc-4db98518d805,swin,Leaf rust,99.53,221.33,Leaf rust,1
+2025-12-22 11:16:38,4139304c-f655-4eaa-a1c0-3a54e1c1db19,efficientnet,Miner,100.0,224.01,Miner,1
+2025-12-22 11:16:38,4139304c-f655-4eaa-a1c0-3a54e1c1db19,mobilenet,Miner,100.0,187.74,Miner,1
+2025-12-22 11:16:38,4139304c-f655-4eaa-a1c0-3a54e1c1db19,swin,Miner,99.82,273.99,Miner,1
+2025-12-22 12:31:17,90c13003-95fa-4f74-b8ad-90658ae8abfb,efficientnet,Cerscospora,98.9,1402.68,Cerscospora,1
+2025-12-22 12:31:17,90c13003-95fa-4f74-b8ad-90658ae8abfb,mobilenet,Cerscospora,100.0,299.11,Cerscospora,1
+2025-12-22 12:31:17,90c13003-95fa-4f74-b8ad-90658ae8abfb,swin,Cerscospora,99.81,857.36,Cerscospora,1
+2025-12-22 13:03:04,4a789edd-6ffe-4a5b-805f-a198adbe73a1,efficientnet,Miner,100.0,2063.34,Miner,1
+2025-12-22 13:03:04,4a789edd-6ffe-4a5b-805f-a198adbe73a1,mobilenet,Miner,100.0,433.22,Miner,1
+2025-12-22 13:03:04,4a789edd-6ffe-4a5b-805f-a198adbe73a1,swin,Miner,99.82,973.64,Miner,1
+2025-12-22 13:04:13,65529b62-6514-4372-bff2-475cad5224f9,efficientnet,Leaf rust,75.71,844.59,Leaf rust,1
+2025-12-22 13:04:13,65529b62-6514-4372-bff2-475cad5224f9,mobilenet,Leaf rust,99.99,290.82,Leaf rust,1
+2025-12-22 13:04:13,65529b62-6514-4372-bff2-475cad5224f9,swin,Leaf rust,99.53,835.26,Leaf rust,1
+2025-12-22 13:09:04,cb373744-9ac9-4402-a64a-50fdec6c2cf9,efficientnet,Không xác định,49.26,310.75,Leaf rust,0
+2025-12-22 13:09:04,cb373744-9ac9-4402-a64a-50fdec6c2cf9,mobilenet,Leaf rust,95.02,226.98,Leaf rust,1
+2025-12-22 13:09:04,cb373744-9ac9-4402-a64a-50fdec6c2cf9,swin,Leaf rust,98.43,922.65,Leaf rust,1
+2025-12-22 14:06:19,85314a67-2997-4ed2-85d2-55ddc939b687,efficientnet,Không xác định,44.83,1055.86,Leaf rust,0
+2025-12-22 14:06:19,85314a67-2997-4ed2-85d2-55ddc939b687,mobilenet,Leaf rust,99.96,467.08,Leaf rust,1
+2025-12-22 14:06:19,85314a67-2997-4ed2-85d2-55ddc939b687,swin,Leaf rust,87.49,1903.18,Leaf rust,1
+2025-12-22 14:07:25,6dd9a41a-265f-4115-b491-3af63d303185,efficientnet,Miner,92.25,270.01,Miner,1
+2025-12-22 14:07:25,6dd9a41a-265f-4115-b491-3af63d303185,mobilenet,Leaf rust,80.77,242.92,Miner,0
+2025-12-22 14:07:25,6dd9a41a-265f-4115-b491-3af63d303185,swin,Không xác định,52.83,641.19,Miner,0
+2025-12-22 14:08:57,e1d5b260-a840-4b00-9746-fe6a2c50a404,efficientnet,Không xác định,67.23,259.94,Không xác định,1
+2025-12-22 14:08:57,e1d5b260-a840-4b00-9746-fe6a2c50a404,mobilenet,Không xác định,54.42,314.85,Không xác định,1
+2025-12-22 14:08:57,e1d5b260-a840-4b00-9746-fe6a2c50a404,swin,Không xác định,53.45,1173.11,Không xác định,1
+2025-12-22 14:10:51,1e47811a-ab76-456e-b946-abd1cf25c1fb,efficientnet,Phoma,93.47,283.51,Leaf rust,0
+2025-12-22 14:10:51,1e47811a-ab76-456e-b946-abd1cf25c1fb,mobilenet,Leaf rust,99.37,568.4,Leaf rust,1
+2025-12-22 14:10:51,1e47811a-ab76-456e-b946-abd1cf25c1fb,swin,Không xác định,55.01,733.29,Leaf rust,0
+2025-12-22 14:11:32,bcab0b12-15b4-4cef-a3e9-b8c1ecc8c750,efficientnet,Miner,99.23,505.46,Miner,1
+2025-12-22 14:11:32,bcab0b12-15b4-4cef-a3e9-b8c1ecc8c750,mobilenet,Miner,100.0,246.78,Miner,1
+2025-12-22 14:11:32,bcab0b12-15b4-4cef-a3e9-b8c1ecc8c750,swin,Miner,99.46,954.46,Miner,1
+2025-12-23 17:06:02,587939dc-c770-4d04-8033-d2435e190a9e,efficientnet,Không xác định,49.26,3092.85,Leaf rust,0
+2025-12-23 17:06:02,587939dc-c770-4d04-8033-d2435e190a9e,mobilenet,Leaf rust,95.02,985.18,Leaf rust,1
+2025-12-23 17:06:02,587939dc-c770-4d04-8033-d2435e190a9e,swin,Leaf rust,98.43,204.08,Leaf rust,1
+2025-12-23 17:06:31,2f6a0180-4c86-45b5-bbde-c2dd3293ddba,efficientnet,Không xác định,53.83,192.93,Leaf rust,0
+2025-12-23 17:06:31,2f6a0180-4c86-45b5-bbde-c2dd3293ddba,mobilenet,Leaf rust,99.67,146.52,Leaf rust,1
+2025-12-23 17:06:31,2f6a0180-4c86-45b5-bbde-c2dd3293ddba,swin,Leaf rust,83.71,185.55,Leaf rust,1
+2025-12-23 17:20:51,cfb8cbeb-6192-445e-8b30-a0fdff2754c4,efficientnet,Không xác định,53.83,3258.41,Leaf rust,0
+2025-12-23 17:20:51,cfb8cbeb-6192-445e-8b30-a0fdff2754c4,mobilenet,Leaf rust,99.67,1384.22,Leaf rust,1
+2025-12-23 17:20:51,cfb8cbeb-6192-445e-8b30-a0fdff2754c4,swin,Leaf rust,83.71,211.49,Leaf rust,1
+2025-12-23 17:27:47,8e41ead6-158e-4038-ae07-b8988caa84e5,efficientnet,Leaf rust,95.58,186.57,Leaf rust,1
+2025-12-23 17:27:47,8e41ead6-158e-4038-ae07-b8988caa84e5,mobilenet,Không xác định,51.45,202.85,Leaf rust,0
+2025-12-23 17:27:47,8e41ead6-158e-4038-ae07-b8988caa84e5,swin,Không xác định,61.58,358.8,Leaf rust,0
+2025-12-23 18:06:11,bb58c706-8d70-4b53-9b1b-ef87e11b057b,efficientnet,Leaf rust,75.71,3242.8,Leaf rust,1
+2025-12-23 18:06:11,bb58c706-8d70-4b53-9b1b-ef87e11b057b,mobilenet,Leaf rust,99.99,2700.54,Leaf rust,1
+2025-12-23 18:06:11,bb58c706-8d70-4b53-9b1b-ef87e11b057b,swin,Leaf rust,99.53,304.82,Leaf rust,1
+2025-12-23 18:13:11,ba1a302a-4156-4ac6-b1e4-5e35098152d8,efficientnet,Leaf rust,75.71,3297.12,Leaf rust,1
+2025-12-23 18:13:11,ba1a302a-4156-4ac6-b1e4-5e35098152d8,mobilenet,Leaf rust,99.99,2664.51,Leaf rust,1
+2025-12-23 18:13:11,ba1a302a-4156-4ac6-b1e4-5e35098152d8,swin,Leaf rust,99.53,224.62,Leaf rust,1
+2025-12-23 18:16:24,ea5d1cc0-e7e8-4c95-886f-8b213e7bc070,efficientnet,Leaf rust,76.48,2920.3,Leaf rust,1
+2025-12-23 18:16:24,ea5d1cc0-e7e8-4c95-886f-8b213e7bc070,mobilenet,Leaf rust,99.99,1302.27,Leaf rust,1
+2025-12-23 18:16:24,ea5d1cc0-e7e8-4c95-886f-8b213e7bc070,swin,Leaf rust,97.91,228.75,Leaf rust,1
+2025-12-23 18:18:16,c45cdc26-aee5-4010-ac0e-a688ec35ded6,efficientnet,Không xác định,72.8,224.56,Leaf rust,0
+2025-12-23 18:18:16,c45cdc26-aee5-4010-ac0e-a688ec35ded6,mobilenet,Leaf rust,95.65,164.03,Leaf rust,1
+2025-12-23 18:18:16,c45cdc26-aee5-4010-ac0e-a688ec35ded6,swin,Leaf rust,95.28,358.35,Leaf rust,1
+2025-12-23 18:50:57,4ed315e2-6909-4343-afd6-9e494f5c52e6,efficientnet,Miner,98.55,5438.74,Miner,1
+2025-12-23 18:50:57,4ed315e2-6909-4343-afd6-9e494f5c52e6,mobilenet,Không xác định,67.97,1785.06,Miner,0
+2025-12-23 18:50:57,4ed315e2-6909-4343-afd6-9e494f5c52e6,swin,Không xác định,55.81,373.31,Miner,0
+2025-12-23 18:51:50,6f577eb6-fba8-4149-babf-c24e0960fbe8,efficientnet,Miner,77.51,274.8,Leaf rust,0
+2025-12-23 18:51:50,6f577eb6-fba8-4149-babf-c24e0960fbe8,mobilenet,Leaf rust,98.91,179.58,Leaf rust,1
+2025-12-23 18:51:50,6f577eb6-fba8-4149-babf-c24e0960fbe8,swin,Leaf rust,99.71,262.97,Leaf rust,1
+2025-12-23 18:52:10,314d098f-0eb0-4261-b6e2-48f10fc3f71d,efficientnet,Phoma,96.47,245.22,Phoma,1
+2025-12-23 18:52:10,314d098f-0eb0-4261-b6e2-48f10fc3f71d,mobilenet,Không xác định,63.75,157.45,Phoma,0
+2025-12-23 18:52:10,314d098f-0eb0-4261-b6e2-48f10fc3f71d,swin,Không xác định,51.8,216.25,Phoma,0
+2025-12-23 18:53:35,b3b936e8-12be-4864-9bd7-27a841b14bd7,efficientnet,Miner,75.7,212.89,Miner,1
+2025-12-23 18:53:35,b3b936e8-12be-4864-9bd7-27a841b14bd7,mobilenet,Không xác định,38.43,164.31,Miner,0
+2025-12-23 18:53:35,b3b936e8-12be-4864-9bd7-27a841b14bd7,swin,Không xác định,65.8,315.27,Miner,0
+2025-12-23 18:56:27,664b74df-3133-47db-9080-fbcf893db467,efficientnet,Miner,75.35,5339.8,Phoma,0
+2025-12-23 18:56:27,664b74df-3133-47db-9080-fbcf893db467,mobilenet,Miner,63.41,1392.69,Phoma,0
+2025-12-23 18:56:27,664b74df-3133-47db-9080-fbcf893db467,swin,Phoma,98.9,189.37,Phoma,1
+2025-12-23 18:56:54,b56b0a69-c2fc-42f6-ae0b-3d8a3afe7cfa,efficientnet,Miner,80.69,220.98,Phoma,0
+2025-12-23 18:56:54,b56b0a69-c2fc-42f6-ae0b-3d8a3afe7cfa,mobilenet,Phoma,98.06,220.72,Phoma,1
+2025-12-23 18:56:54,b56b0a69-c2fc-42f6-ae0b-3d8a3afe7cfa,swin,Miner,72.42,283.5,Phoma,0
+2025-12-23 19:12:44,11ad74e9-e861-492b-890c-5e811f1168ae,efficientnet,Leaf rust,74.82,1859.83,Leaf rust,1
+2025-12-23 19:12:44,11ad74e9-e861-492b-890c-5e811f1168ae,mobilenet,Cerscospora,49.02,283.64,Leaf rust,0
+2025-12-23 19:12:44,11ad74e9-e861-492b-890c-5e811f1168ae,swin,Cerscospora,69.11,1085.21,Leaf rust,0
+2025-12-23 19:55:14,15a3ea98-8683-4ec4-9802-07c302dca926,efficientnet,Phoma,94.13,840.32,Phoma,1
+2025-12-23 19:55:14,15a3ea98-8683-4ec4-9802-07c302dca926,mobilenet,Phoma,88.58,258.69,Phoma,1
+2025-12-23 19:55:14,15a3ea98-8683-4ec4-9802-07c302dca926,swin,Leaf rust,67.21,656.18,Phoma,0
+2025-12-23 20:09:04,1ecc292d-0f6f-4d59-a4a2-fca00b505f3e,efficientnet,Phoma,94.13,3548.84,Phoma,1
+2025-12-23 20:09:04,1ecc292d-0f6f-4d59-a4a2-fca00b505f3e,mobilenet,Phoma,88.58,1990.96,Phoma,1
+2025-12-23 20:09:04,1ecc292d-0f6f-4d59-a4a2-fca00b505f3e,swin,Leaf rust,67.21,397.99,Phoma,0
+2025-12-23 20:09:27,2572a5ff-2d54-4c28-95e9-b5109e0b81d1,efficientnet,Miner,75.7,230.81,Miner,1
+2025-12-23 20:09:27,2572a5ff-2d54-4c28-95e9-b5109e0b81d1,mobilenet,Leaf rust,38.43,137.92,Miner,0
+2025-12-23 20:09:27,2572a5ff-2d54-4c28-95e9-b5109e0b81d1,swin,Leaf rust,65.8,346.26,Miner,0
+2025-12-23 20:09:50,518e9bdc-9586-473b-9251-0d0062ee65fa,efficientnet,Leaf rust,91.29,262.7,Leaf rust,1
+2025-12-23 20:09:50,518e9bdc-9586-473b-9251-0d0062ee65fa,mobilenet,Phoma,98.71,215.67,Leaf rust,0
+2025-12-23 20:09:50,518e9bdc-9586-473b-9251-0d0062ee65fa,swin,Phoma,85.27,215.41,Leaf rust,0
+2025-12-23 20:10:09,14f0308b-6fc9-479a-b3ea-106bfada6f6c,efficientnet,Miner,64.81,261.8,Miner,1
+2025-12-23 20:10:09,14f0308b-6fc9-479a-b3ea-106bfada6f6c,mobilenet,Phoma,52.32,202.87,Miner,0
+2025-12-23 20:10:09,14f0308b-6fc9-479a-b3ea-106bfada6f6c,swin,Miner,82.69,277.67,Miner,1
+2025-12-23 20:26:03,438969bc-bd5a-40e4-84d1-c1836cf6cc16,swin,Miner,99.65,324.48,Không xác định,0
+2025-12-23 20:28:04,fc2961ad-e55e-4cd5-9090-2837951c5ba6,efficientnet,Miner,99.98,2800.33,Miner,1
+2025-12-23 20:28:04,fc2961ad-e55e-4cd5-9090-2837951c5ba6,mobilenet,Miner,100.0,1333.32,Miner,1
+2025-12-23 20:28:04,fc2961ad-e55e-4cd5-9090-2837951c5ba6,swin,Miner,99.76,195.28,Miner,1
+2025-12-27 18:08:06,f12ba83b-af53-4d87-b90b-9b0a885c2094,efficientnet,Leaf rust,82.05,5254.18,Leaf rust,1
+2025-12-27 18:08:06,f12ba83b-af53-4d87-b90b-9b0a885c2094,mobilenet,Leaf rust,89.59,1948.84,Leaf rust,1
+2025-12-27 18:08:06,f12ba83b-af53-4d87-b90b-9b0a885c2094,swin,Leaf rust,77.87,880.7,Leaf rust,1
+2025-12-27 18:29:00,b6d49e57-c62b-42a7-9f05-dd2a196c74a9,efficientnet,Không xác định,67.73,456.93,Không xác định,1
+2025-12-27 18:29:00,b6d49e57-c62b-42a7-9f05-dd2a196c74a9,mobilenet,Cerscospora,99.96,251.94,Không xác định,0
+2025-12-27 18:29:00,b6d49e57-c62b-42a7-9f05-dd2a196c74a9,swin,Cerscospora,98.85,361.09,Không xác định,0
+2025-12-27 19:01:04,925e3188-30c2-4bbb-a268-5b5d6ab55043,efficientnet,Không xác định,67.73,366.92,Không xác định,1
+2025-12-27 19:01:04,925e3188-30c2-4bbb-a268-5b5d6ab55043,mobilenet,Cerscospora,99.96,204.23,Không xác định,0
+2025-12-27 19:01:04,925e3188-30c2-4bbb-a268-5b5d6ab55043,swin,Cerscospora,98.85,335.04,Không xác định,0
+2025-12-27 19:01:40,82d47237-4236-4f10-b7b5-9982652fe6d8,efficientnet,Không xác định,67.73,230.86,Không xác định,1
+2025-12-27 19:01:40,82d47237-4236-4f10-b7b5-9982652fe6d8,mobilenet,Cerscospora,99.96,184.35,Không xác định,0
+2025-12-27 19:01:40,82d47237-4236-4f10-b7b5-9982652fe6d8,swin,Cerscospora,98.85,272.84,Không xác định,0
+2025-12-28 18:15:54,2c33f7ba-10d3-4f35-8189-7c1f06cb4f9f,efficientnet,Không xác định,72.1,4975.16,Không xác định,1
+2025-12-28 18:15:54,2c33f7ba-10d3-4f35-8189-7c1f06cb4f9f,mobilenet,Cerscospora,99.2,1744.53,Không xác định,0
+2025-12-28 18:15:54,2c33f7ba-10d3-4f35-8189-7c1f06cb4f9f,swin,Cerscospora,98.93,663.11,Không xác định,0
+2025-12-29 00:36:44,c34b8ad4-ec9c-465f-afe9-676983440752,efficientnet,Không xác định,69.2,3335.75,Không xác định,1
+2025-12-29 00:36:44,c34b8ad4-ec9c-465f-afe9-676983440752,mobilenet,Leaf rust,94.81,1084.42,Không xác định,0
+2025-12-29 00:36:44,c34b8ad4-ec9c-465f-afe9-676983440752,swin,Leaf rust,94.72,195.08,Không xác định,0
+2025-12-29 00:40:00,d77825e3-33cf-4cf0-b37a-11763f640af0,efficientnet,Không xác định,69.2,5241.94,Không xác định,1
+2025-12-29 00:40:00,d77825e3-33cf-4cf0-b37a-11763f640af0,mobilenet,Leaf rust,94.81,2698.07,Không xác định,0
+2025-12-29 00:40:00,d77825e3-33cf-4cf0-b37a-11763f640af0,swin,Leaf rust,94.72,184.75,Không xác định,0
+2025-12-29 00:40:22,c9241e8d-24b8-46d2-a472-2300e7136aad,efficientnet,Không xác định,69.2,237.23,Không xác định,1
+2025-12-29 00:40:22,c9241e8d-24b8-46d2-a472-2300e7136aad,mobilenet,Leaf rust,94.81,142.0,Không xác định,0
+2025-12-29 00:40:22,c9241e8d-24b8-46d2-a472-2300e7136aad,swin,Leaf rust,94.72,213.54,Không xác định,0
+2025-12-29 00:46:30,97affe86-a02d-4833-9add-7c18cf8bf8c6,efficientnet,Không xác định,63.43,200.55,Không xác định,1
+2025-12-29 00:46:30,97affe86-a02d-4833-9add-7c18cf8bf8c6,mobilenet,Cerscospora,90.61,147.63,Không xác định,0
+2025-12-29 00:46:30,97affe86-a02d-4833-9add-7c18cf8bf8c6,swin,Leaf rust,97.62,299.61,Không xác định,0
+2025-12-29 00:54:33,8cd23d2d-dc14-4b1e-b3d6-ed0e750b4a93,efficientnet,Không xác định,63.43,218.0,Không xác định,1
+2025-12-29 00:54:33,8cd23d2d-dc14-4b1e-b3d6-ed0e750b4a93,mobilenet,Cerscospora,90.61,193.02,Không xác định,0
+2025-12-29 00:54:33,8cd23d2d-dc14-4b1e-b3d6-ed0e750b4a93,swin,Leaf rust,97.62,205.4,Không xác định,0
+2025-12-29 00:54:36,b6d6fb56-8d29-4b31-91a8-b1df8fa68005,efficientnet,Không xác định,63.43,96.72,Không xác định,1
+2025-12-29 00:54:36,b6d6fb56-8d29-4b31-91a8-b1df8fa68005,mobilenet,Cerscospora,90.61,75.95,Không xác định,0
+2025-12-29 00:54:36,b6d6fb56-8d29-4b31-91a8-b1df8fa68005,swin,Leaf rust,97.62,255.11,Không xác định,0
+2025-12-29 00:55:25,307c86b1-be3d-40ca-a12c-7a7309c050cc,efficientnet,Miner,81.85,217.51,Miner,1
+2025-12-29 00:55:25,307c86b1-be3d-40ca-a12c-7a7309c050cc,mobilenet,Miner,99.97,223.61,Miner,1
+2025-12-29 00:55:25,307c86b1-be3d-40ca-a12c-7a7309c050cc,swin,Miner,98.13,188.31,Miner,1
+2025-12-29 00:55:29,ca0e31de-3f21-4af0-9dd1-b22c7c9d362f,efficientnet,Miner,81.85,213.0,Miner,1
+2025-12-29 00:55:29,ca0e31de-3f21-4af0-9dd1-b22c7c9d362f,mobilenet,Miner,99.97,107.14,Miner,1
+2025-12-29 00:55:29,ca0e31de-3f21-4af0-9dd1-b22c7c9d362f,swin,Miner,98.13,237.46,Miner,1
+2025-12-29 00:58:31,c039fc94-46aa-4f30-8824-7ca078dfec62,efficientnet,Miner,100.0,171.02,Miner,1
+2025-12-29 00:58:31,c039fc94-46aa-4f30-8824-7ca078dfec62,mobilenet,Miner,100.0,153.02,Miner,1
+2025-12-29 00:58:31,c039fc94-46aa-4f30-8824-7ca078dfec62,swin,Miner,99.44,281.48,Miner,1
+2025-12-29 01:21:01,00315800-c486-4ef5-a8db-1c2d2f22d1ea,efficientnet,Miner,99.86,3143.08,Miner,1
+2025-12-29 01:21:01,00315800-c486-4ef5-a8db-1c2d2f22d1ea,mobilenet,Miner,100.0,1447.67,Miner,1
+2025-12-29 01:21:01,00315800-c486-4ef5-a8db-1c2d2f22d1ea,swin,Miner,99.0,455.6,Miner,1
+2025-12-29 11:16:21,ef163038-61ce-4d71-be01-032b7d39ba2a,efficientnet,Không xác định,42.26,4575.08,Không xác định,1
+2025-12-29 11:16:21,ef163038-61ce-4d71-be01-032b7d39ba2a,mobilenet,Không xác định,67.99,1694.54,Không xác định,1
+2025-12-29 11:16:21,ef163038-61ce-4d71-be01-032b7d39ba2a,swin,Không xác định,40.64,437.36,Không xác định,1
+2025-12-29 11:23:09,6a5df11c-c48f-478f-9df1-c2317ee2a18e,efficientnet,Cerscospora,69.16,3861.35,Cerscospora,1
+2025-12-29 11:23:09,6a5df11c-c48f-478f-9df1-c2317ee2a18e,mobilenet,Cerscospora,61.13,2000.25,Cerscospora,1
+2025-12-29 11:23:09,6a5df11c-c48f-478f-9df1-c2317ee2a18e,swin,Phoma,55.66,240.81,Cerscospora,0
+2025-12-29 11:25:46,ab9d9c0d-8587-40fe-afeb-44d15ebd87e1,efficientnet,Không xác định,44.33,207.0,Không xác định,1
+2025-12-29 11:25:46,ab9d9c0d-8587-40fe-afeb-44d15ebd87e1,mobilenet,Phoma,48.04,174.79,Không xác định,0
+2025-12-29 11:25:46,ab9d9c0d-8587-40fe-afeb-44d15ebd87e1,swin,Phoma,87.96,200.17,Không xác định,0
+2025-12-29 11:28:14,8d651999-f85a-41dd-97b5-f64f940fe301,efficientnet,Miner,76.5,229.91,Miner,1
+2025-12-29 11:28:14,8d651999-f85a-41dd-97b5-f64f940fe301,mobilenet,Miner,98.63,113.67,Miner,1
+2025-12-29 11:28:14,8d651999-f85a-41dd-97b5-f64f940fe301,swin,Miner,99.85,243.66,Miner,1
+2025-12-29 16:37:26,fa47ebc2-11f2-489c-b758-ac144a67c59c,efficientnet,Miner,86.96,27468.17,Miner,1
+2025-12-29 16:37:26,fa47ebc2-11f2-489c-b758-ac144a67c59c,mobilenet,Miner,99.6,1396.71,Miner,1
+2025-12-29 16:37:26,fa47ebc2-11f2-489c-b758-ac144a67c59c,swin,Miner,99.89,302.77,Miner,1
+2025-12-30 00:15:30,19f06020-71b7-461c-a67a-dd82bc9e73c6,efficientnet,Phoma,51.58,3345.91,Phoma,1
+2025-12-30 00:15:30,19f06020-71b7-461c-a67a-dd82bc9e73c6,mobilenet,Phoma,57.45,2314.82,Phoma,1
+2025-12-30 00:15:30,19f06020-71b7-461c-a67a-dd82bc9e73c6,swin,Phoma,82.14,377.04,Phoma,1
+2025-12-30 12:45:48,996be04c-194b-4b25-9359-b4ff5ae82316,efficientnet,Miner,82.28,3625.43,Miner,1
+2025-12-30 12:45:48,996be04c-194b-4b25-9359-b4ff5ae82316,mobilenet,Miner,99.84,1956.31,Miner,1
+2025-12-30 12:45:48,996be04c-194b-4b25-9359-b4ff5ae82316,swin,Miner,99.88,386.63,Miner,1
+2025-12-30 12:52:41,33e4b38e-e022-44ba-a5fe-89227489834f,efficientnet,Miner,76.5,249.02,Miner,1
+2025-12-30 12:52:41,33e4b38e-e022-44ba-a5fe-89227489834f,mobilenet,Miner,98.63,188.67,Miner,1
+2025-12-30 12:52:41,33e4b38e-e022-44ba-a5fe-89227489834f,swin,Miner,99.85,506.56,Miner,1
+2025-12-30 15:20:02,c3c7a95b-5abb-490c-baf0-578d9b842df4,efficientnet,Miner,76.5,4819.23,Miner,1
+2025-12-30 15:20:02,c3c7a95b-5abb-490c-baf0-578d9b842df4,mobilenet,Miner,98.63,2548.95,Miner,1
+2025-12-30 15:20:02,c3c7a95b-5abb-490c-baf0-578d9b842df4,swin,Miner,99.85,548.26,Miner,1
+2025-12-30 18:42:51,a63363d8-d76d-4d09-b977-74a209880e0a,mobilenet,Miner,100.0,2663.57,Miner,1
+2025-12-30 18:42:51,a63363d8-d76d-4d09-b977-74a209880e0a,swin,Miner,99.97,289.57,Miner,1
+2025-12-30 18:44:21,dda64da5-1683-4245-b195-2b65ce127f73,mobilenet,Phoma,77.16,152.36,Phoma,1
+2025-12-30 18:44:21,dda64da5-1683-4245-b195-2b65ce127f73,swin,Phoma,99.06,288.79,Phoma,1
+2025-12-30 18:46:57,3f3da0bc-8141-40ca-9e84-b1383464a070,mobilenet,Miner,100.0,2179.82,Miner,1
+2025-12-30 18:46:57,3f3da0bc-8141-40ca-9e84-b1383464a070,swin,Miner,99.97,362.34,Miner,1
+2025-12-30 18:53:00,7c1129bc-4b17-4d96-99e0-4531db6ecfb8,efficientnet,Phoma,68.81,4338.01,Phoma,1
+2025-12-30 18:53:00,7c1129bc-4b17-4d96-99e0-4531db6ecfb8,mobilenet,Phoma,63.85,806.39,Phoma,1
+2025-12-30 18:53:00,7c1129bc-4b17-4d96-99e0-4531db6ecfb8,swin,Phoma,84.89,271.26,Phoma,1
+2025-12-30 19:05:56,e76a1777-bc4b-4ca6-93bd-2cffdd87fa1a,efficientnet,Phoma,78.5,795.94,Phoma,1
+2025-12-30 19:05:56,e76a1777-bc4b-4ca6-93bd-2cffdd87fa1a,mobilenet,Phoma,77.16,292.43,Phoma,1
+2025-12-30 19:05:56,e76a1777-bc4b-4ca6-93bd-2cffdd87fa1a,swin,Phoma,99.06,410.64,Phoma,1
+2025-12-30 19:14:43,ba9f036a-e847-4e59-818f-ed5d9500ade3,efficientnet,Miner,76.5,1188.49,Miner,1
+2025-12-30 19:14:43,ba9f036a-e847-4e59-818f-ed5d9500ade3,mobilenet,Miner,98.63,284.32,Miner,1
+2025-12-30 19:14:43,ba9f036a-e847-4e59-818f-ed5d9500ade3,swin,Miner,99.85,652.9,Miner,1
+2025-12-30 19:32:50,ba77da07-669b-4f95-bce4-2d0626d137b6,efficientnet,Miner,82.28,4631.42,Miner,1
+2025-12-30 19:32:50,ba77da07-669b-4f95-bce4-2d0626d137b6,mobilenet,Miner,99.84,2145.1,Miner,1
+2025-12-30 19:32:50,ba77da07-669b-4f95-bce4-2d0626d137b6,swin,Miner,99.88,320.8,Miner,1
+2025-12-30 19:55:54,42893c16-4410-46a6-9ded-85a28d4b8f33,efficientnet,Miner,95.73,616.5,Miner,1
+2025-12-30 19:55:54,42893c16-4410-46a6-9ded-85a28d4b8f33,mobilenet,Miner,100.0,232.2,Miner,1
+2025-12-30 19:55:54,42893c16-4410-46a6-9ded-85a28d4b8f33,swin,Miner,99.97,671.6,Miner,1

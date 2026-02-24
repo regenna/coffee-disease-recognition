@@ -1,0 +1,20 @@
+{
+  "best_weights": {
+    "efficientnet": 0.9500000000000001,
+    "swin": 0.05,
+    "mobilenet": 0.0
+  },
+  "best_score": 0.6821804570180566,
+  "metric": "macro_f1",
+  "step": 0.05,
+  "val_dir": "D:\\chuongtrinhhoc\\doancn\\app\\final\\val_tune",
+  "img_size": 224,
+  "batch_size": 16,
+  "class_names": [
+    "Cerscospora",
+    "Healthy",
+    "Leaf rust",
+    "Miner",
+    "Phoma"
+  ]
+}

@@ -1,0 +1,33 @@
+# ================= AI / DATA =================
+backend/dataset_reject/
+model_ct/
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.tflite
+
+# ================= ZIP =================
+*.zip
+
+# ================= Flutter =================
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+
+# ================= IDE =================
+.idea/
+*.iml
+.vscode/
+
+# ================= OS =================
+.DS_Store
+Thumbs.db
+*.log
+
+model_ct/
+backend/models_old/
+backend/val_tune/
+backend/models/

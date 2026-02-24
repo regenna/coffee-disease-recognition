@@ -1,0 +1,37 @@
+name: doanchuyennghanh03
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Chụp và chọn ảnh từ thư viện
+  image_picker: ^1.0.7
+
+  # Kết nối API qua HTTP
+  http: ^1.1.0
+  path: ^1.9.0
+  http_parser: ^4.0.2
+  fl_chart: ^0.68.0
+
+  # Kết nối socket với server
+  socket_io_client: ^2.0.3+1
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/anh_ca_phe.jpg
